@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/cakecanvas.tsx","./src/components/checkoutprepmodal.tsx","./src/components/configpanel.tsx","./src/data/cakeoptions.ts","./src/data/cakethemes.ts","./src/store/usecakestore.ts","./src/types/cake.ts"],"version":"5.9.3"}

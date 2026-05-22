@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title desc">
+  <title id="title">Confeiteira decorando bolo</title>
+  <desc id="desc">Ilustração vetorial de uma confeiteira usando chapéu branco e lenço azul decorando um bolo colorido de três andares.</desc>
+  <defs>
+    <style>
+      .line{fill:none;stroke:#252525;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+      .line2{fill:none;stroke:#252525;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+      .skin{fill:#f59a7d}
+      .skin2{fill:#ef8e70}
+      .hair{fill:#2d2926}
+      .white{fill:#fff}
+      .blue{fill:#87b5cd}
+      .cake-pink{fill:#f4a2ad}
+      .cake-green{fill:#9fd8b7}
+      .cake-yellow{fill:#f4df9e}
+      .cream{fill:#fbfbf7}
+      .shadow{fill:#000;opacity:.06}
+      .sprinkle-red{stroke:#ef8e91;stroke-width:5;stroke-linecap:round}
+      .sprinkle-blue{stroke:#87b5cd;stroke-width:5;stroke-linecap:round}
+      .sprinkle-yellow{stroke:#f6c47d;stroke-width:5;stroke-linecap:round}
+    </style>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#fff"/>
+
+  <!-- mesa -->
+  <path class="line" d="M136 808h21M161 808h727"/>
+
+  <!-- bolo: prato -->
+  <path class="white" d="M534 784h308c0 12-10 17-24 17H558c-14 0-24-5-24-17z"/>
+  <path class="line" d="M534 784h308c0 12-10 17-24 17H558c-14 0-24-5-24-17z"/>
+  <path class="line2" d="M640 801l-8 17h96l-8-17"/>
+
+  <!-- bolo base -->
+  <path class="cake-pink" d="M560 692h255c5 0 9 4 9 9v84H559v-84c0-5 4-9 9-9z"/>
+  <path class="shadow" d="M559 760c78 8 203-3 265-55v80H559z"/>
+  <path class="line" d="M560 692h255c5 0 9 4 9 9v84H559v-84c0-5 4-9 9-9z"/>
+
+  <!-- bolo meio -->
+  <path class="cake-green" d="M582 606h205c5 0 9 4 9 9v71c0 4-4 8-9 8H581c-5 0-9-4-9-8v-71c0-5 4-9 10-9z"/>
+  <path class="shadow" d="M572 667c72 2 159-3 224-29v48c0 4-4 8-9 8H581c-5 0-9-4-9-8z"/>
+  <path class="line" d="M582 606h205c5 0 9 4 9 9v71c0 4-4 8-9 8H581c-5 0-9-4-9-8v-71c0-5 4-9 10-9z"/>
+
+  <!-- bolo topo -->
+  <path class="cake-yellow" d="M621 530h136c5 0 9 4 9 9v59c0 5-4 9-9 9H621c-5 0-9-4-9-9v-59c0-5 4-9 9-9z"/>
+  <path class="shadow" d="M612 579c53 11 111 5 154-15v34c0 5-4 9-9 9H621c-5 0-9-4-9-9z"/>
+  <path class="line" d="M621 530h136c5 0 9 4 9 9v59c0 5-4 9-9 9H621c-5 0-9-4-9-9v-59c0-5 4-9 9-9z"/>
+
+  <!-- pingos de chantilly -->
+  <g>
+    <path class="cream" d="M611 595c-12 14-11 23 1 24 11 1 17-7 10-17-4-5-8-6-11-7z"/><path class="line2" d="M611 595c-12 14-11 23 1 24 11 1 17-7 10-17-4-5-8-6-11-7z"/>
+    <path class="cream" d="M740 595c-12 14-11 23 1 24 11 1 17-7 10-17-4-5-8-6-11-7z"/><path class="line2" d="M740 595c-12 14-11 23 1 24 11 1 17-7 10-17-4-5-8-6-11-7z"/>
+    <path class="cream" d="M781 593c-11 12-10 21 1 22 10 1 15-7 9-16-3-4-7-5-10-6z"/><path class="line2" d="M781 593c-11 12-10 21 1 22 10 1 15-7 9-16-3-4-7-5-10-6z"/>
+    <path class="cream" d="M610 676c-12 14-11 23 1 24 11 1 17-7 10-17-4-5-8-6-11-7z"/><path class="line2" d="M610 676c-12 14-11 23 1 24 11 1 17-7 10-17-4-5-8-6-11-7z"/>
+    <path class="cream" d="M627 674c-13 15-12 25 2 26 12 1 18-8 10-19-4-5-8-6-12-7z"/><path class="line2" d="M627 674c-13 15-12 25 2 26 12 1 18-8 10-19-4-5-8-6-12-7z"/>
+    <path class="cream" d="M734 674c-13 15-12 25 2 26 12 1 18-8 10-19-4-5-8-6-12-7z"/><path class="line2" d="M734 674c-13 15-12 25 2 26 12 1 18-8 10-19-4-5-8-6-12-7z"/>
+    <path class="cream" d="M773 674c-13 15-12 25 2 26 12 1 18-8 10-19-4-5-8-6-12-7z"/><path class="line2" d="M773 674c-13 15-12 25 2 26 12 1 18-8 10-19-4-5-8-6-12-7z"/>
+    <circle class="cream" cx="800" cy="688" r="6"/><circle class="line2" cx="800" cy="688" r="6"/>
+  </g>
+
+  <!-- confeitos -->
+  <g opacity=".9">
+    <path class="sprinkle-red" d="M625 564l6-2"/><path class="sprinkle-red" d="M663 548l3-5"/><path class="sprinkle-red" d="M693 558v6"/><path class="sprinkle-red" d="M719 562l4 5"/><path class="sprinkle-red" d="M746 549l2-4"/>
+    <path class="sprinkle-blue" d="M738 580l7-2"/><path class="sprinkle-yellow" d="M599 638l3-5"/><path class="sprinkle-blue" d="M644 631l-1 6"/><path class="sprinkle-yellow" d="M660 652l7-1"/><path class="sprinkle-red" d="M722 632l5 3"/><path class="sprinkle-yellow" d="M622 657l3-4"/>
+  </g>
+
+  <!-- corpo confeiteira -->
+  <path class="blue" d="M249 715h195v93H218l31-93z"/>
+  <path class="line" d="M249 715h195v93H218l31-93z"/>
+  <path class="line2" d="M289 733c31 5 75 5 124 3"/>
+
+  <path class="white" d="M253 714c8-84 8-178 91-205l79 3c65 22 81 85 82 204-68 6-171 5-252-2z"/>
+  <path class="line" d="M253 714c8-84 8-178 91-205l79 3c65 22 81 85 82 204-68 6-171 5-252-2z"/>
+  <path class="line2" d="M390 514c26 63 51 125 55 203"/>
+  <path class="line2" d="M339 505c-35 22-58 43-66 92"/>
+  <circle class="line2" cx="391" cy="572" r="6"/><circle class="line2" cx="432" cy="569" r="5"/><circle class="line2" cx="391" cy="628" r="6"/>
+
+  <!-- lenço -->
+  <path class="blue" d="M379 455c18 1 28 7 33 19-3 19-13 29-32 32-13-6-20-17-18-31 2-11 7-18 17-20z"/>
+  <path class="line" d="M379 455c18 1 28 7 33 19-3 19-13 29-32 32-13-6-20-17-18-31 2-11 7-18 17-20z"/>
+  <path class="blue" d="M363 478l-30-56 59 37z"/><path class="line2" d="M363 478l-30-56 59 37z"/>
+  <path class="blue" d="M410 474l53-33-43 72z"/><path class="line2" d="M410 474l53-33-43 72z"/>
+
+  <!-- cabeça e cabelo -->
+  <path class="hair" d="M320 313c-26 7-38 25-28 48 11 26 36 37 64 31 20-4 30-20 32-39l49-48c-40 0-82 2-117 8z"/>
+  <path class="skin" d="M341 295c30-23 87-18 123 8 6 50-14 100-57 121-20 10-42 2-59-12-31-26-33-90-7-117z"/>
+  <path class="hair" d="M318 316c22 2 88 5 143-14-27-25-93-31-129-5-8 6-12 11-14 19z"/>
+  <path class="line" d="M341 295c30-23 87-18 123 8 6 50-14 100-57 121-20 10-42 2-59-12"/>
+  <path class="line2" d="M345 362c-11-17-26-13-22 3 3 13 13 19 22 17"/>
+  <path class="line2" d="M409 346c9-5 17-4 23 2"/>
+  <path class="line2" d="M414 384c3 12 19 16 29 8"/>
+  <circle fill="#252525" cx="417" cy="363" r="4"/><circle fill="#252525" cx="452" cy="366" r="4"/>
+  <path class="line2" d="M451 344c-7 25-4 38 2 45"/>
+
+  <!-- chapéu -->
+  <path class="white" d="M321 256c7-30 38-51 72-45 17-18 56-28 81-12 16 10 25 24 27 40 18 8 23 33 9 51-57 12-124 12-190-3-34 0-44-42 1-31z"/>
+  <path class="line" d="M321 256c7-30 38-51 72-45 17-18 56-28 81-12 16 10 25 24 27 40 18 8 23 33 9 51"/>
+  <path class="line2" d="M313 230c19 10 45 13 70 8"/>
+  <path class="line2" d="M363 220c42-34 96-35 107-7"/>
+  <path class="line2" d="M475 229c-3 16-9 26-19 30"/>
+  <path class="white" d="M320 286c45-21 98-32 146-25l5 58c-49-11-100-10-146 3z"/>
+  <path class="line" d="M320 286c45-21 98-32 146-25l5 58c-49-11-100-10-146 3z"/>
+
+  <!-- braço esquerdo -->
+  <path class="white" d="M316 527c18 39 31 81 59 95 34 17 82-10 122-52l45 45c-50 64-129 99-193 63-33-19-48-75-64-130"/>
+  <path class="line" d="M316 527c18 39 31 81 59 95 34 17 82-10 122-52l45 45c-50 64-129 99-193 63-33-19-48-75-64-130"/>
+  <path class="line2" d="M356 614c35-20 82-22 121-6"/>
+
+  <!-- braço direito -->
+  <path class="white" d="M450 557l71-26c23 3 42 31 37 57l-51 35c-31-17-49-37-57-66z"/>
+  <path class="line" d="M450 557l71-26c23 3 42 31 37 57l-51 35c-31-17-49-37-57-66z"/>
+
+  <!-- saco de confeitar -->
+  <path class="white" d="M493 485c-32-12-24-25-3-31 5-18 17-19 30-8 11-21 26-18 18 17l2 24z"/>
+  <path class="line" d="M493 485c-32-12-24-25-3-31 5-18 17-19 30-8 11-21 26-18 18 17l2 24z"/>
+  <path class="white" d="M527 486l38 95-43-1-9-91z"/>
+  <path class="line" d="M527 486l38 95-43-1-9-91z"/>
+  <path class="blue" d="M565 581l38 21-8-44-30 23z"/><path class="line" d="M565 581l38 21-8-44-30 23z"/>
+  <path class="line2" d="M513 489c12-3 26-3 40 1"/>
+
+  <!-- mãos -->
+  <path class="skin" d="M482 517c14-15 37-24 57-31 21 3 39 18 42 37 8 5 11 12 8 19 9 5 11 16 2 22 6 11 0 19-13 17-4 11-15 11-24 7l-52-29c-14-6-28-25-20-42z"/>
+  <path class="line" d="M482 517c14-15 37-24 57-31 21 3 39 18 42 37"/>
+  <path class="line2" d="M543 515c20-12 37-9 46 6"/>
+  <path class="line2" d="M533 534c23-14 47-9 56 8"/>
+  <path class="line2" d="M528 554c22-9 42-7 55 9"/>
+  <path class="line2" d="M522 574c17-5 31-2 42 10"/>
+  <path class="line2" d="M501 560c-12-8-20-19-19-33"/>
+</svg>
