@@ -104,10 +104,15 @@ export function CheckoutPrepModal({ open, total, whatsappUrl, onClose }: Checkou
   const [finished, setFinished] = useState(false);
   const [animationRun, setAnimationRun] = useState(0);
 
-  const { tiers, tierCircumferences, flavor, fillings, tierFrostingColors, topperMessage, topperType, themeId } = useCakeStore();
+  const { tiers, tierCircumferences, flavor, fillings, tierFrostingColors, topperMessage, topperType, themeId, customFilling } = useCakeStore();
   const selectedTheme = getThemeById(themeId);
   const flavorOption = flavorOptions.find((option) => option.value === flavor) ?? flavorOptions[0];
   const spongeColor = tintToHex(flavorOption.tint);
+  const topperLines = topperMessage.split('\n').filter(Boolean);
+  const fillingSummary = fillings
+    .slice(0, tiers)
+    .map((filling) => (filling === 'other' ? `Outro: ${customFilling || 'a informar'}` : getFillingLabel(filling)))
+    .join(', ');
   const prepSteps = useMemo(
     () => [
       `massa ${flavorOption.label.toLowerCase()}`,
@@ -217,7 +222,11 @@ export function CheckoutPrepModal({ open, total, whatsappUrl, onClose }: Checkou
                   <img src={selectedTheme.topperAsset} alt="" className="max-h-24 max-w-36 object-contain drop-shadow-xl" />
                 ) : (
                   <div className="rounded-[8px] border-2 border-[#3f2a21] bg-[#fffaf5] px-4 py-2 text-center text-sm font-black text-[#3f2a21] shadow-soft">
-                    {topperMessage || 'Parabens'}
+                    {(topperLines.length ? topperLines : ['Parabens']).map((line) => (
+                      <span key={line} className="block">
+                        {line}
+                      </span>
+                    ))}
                   </div>
                 )}
                 <div className="h-12 w-1 rounded-full bg-[#3f2a21]" />
@@ -278,11 +287,11 @@ export function CheckoutPrepModal({ open, total, whatsappUrl, onClose }: Checkou
             </div>
             <div className="flex justify-between gap-4">
               <span>Recheios</span>
-              <strong className="min-w-0 break-words text-right text-[#3f2a21]">{fillings.slice(0, tiers).map(getFillingLabel).join(', ')}</strong>
+              <strong className="min-w-0 break-words text-right text-[#3f2a21]">{fillingSummary}</strong>
             </div>
             <div className="flex justify-between gap-4">
               <span>Topo</span>
-              <strong className="min-w-0 break-words text-right text-[#3f2a21]">{topperMessage || selectedTheme.topperMessage}</strong>
+              <strong className="min-w-0 whitespace-pre-line break-words text-right text-[#3f2a21]">{topperMessage || selectedTheme.topperMessage}</strong>
             </div>
           </div>
 

@@ -76,22 +76,22 @@ export function App() {
 
   return (
     <main className="min-h-screen bg-[#FFF7F8] text-[#333333]">
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-[#FFD6DC] bg-white px-4">
-        <nav className="mx-auto flex h-24 max-w-7xl items-center justify-between gap-4">
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-white/45 bg-white/72 px-4 shadow-[0_10px_35px_rgba(111,36,41,0.08)] backdrop-blur-xl">
+        <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4">
           <a href="#inicio" className="flex min-w-0 items-center gap-3">
-            <img src="/assets/logo_fb.png" alt="FB Confeitaria" className="h-16 w-auto max-w-[250px] object-contain" />
+            <img src="/assets/logo_fb.png" alt="FB Confeitaria" className="h-12 w-auto max-w-[220px] object-contain sm:h-14" />
           </a>
-          <div className="hidden items-center gap-1 text-sm font-bold text-[#6F2429] md:flex">
-            <a href="#bolos" className="rounded-full px-4 py-2 transition hover:bg-[#FFD6DC]">Galeria</a>
-            <a href="#sobre" className="rounded-full px-4 py-2 transition hover:bg-[#FFD6DC]">Nossas confeiteiras</a>
-            <a href="#configurador" className="rounded-full bg-[#FF8FA1] px-5 py-2.5 text-white shadow-[0_10px_22px_rgba(255,143,161,0.35)] transition hover:bg-[#F8A0A5]">
+          <div className="hidden items-center gap-1 text-sm font-bold text-[#6F2429]/82 md:flex">
+            <a href="#bolos" className="rounded-full px-3.5 py-2 transition hover:bg-white/70 hover:text-[#7B1E2B]">Galeria</a>
+            <a href="#sobre" className="rounded-full px-3.5 py-2 transition hover:bg-white/70 hover:text-[#7B1E2B]">Nossas confeiteiras</a>
+            <a href="#configurador" className="rounded-full bg-[#FF8FA1] px-5 py-2.5 text-white shadow-[0_10px_22px_rgba(255,143,161,0.26)] transition hover:bg-[#F8A0A5]">
               Monte seu bolo
             </a>
-            <a href="#localizacao" className="rounded-full px-4 py-2 transition hover:bg-[#FFD6DC]">Localizacao</a>
+            <a href="#localizacao" className="rounded-full px-3.5 py-2 transition hover:bg-white/70 hover:text-[#7B1E2B]">Localizacao</a>
           </div>
           <a
             href="#configurador"
-            className="inline-flex rounded-full bg-[#FF8FA1] px-4 py-2 text-sm font-black text-white shadow-[0_10px_22px_rgba(255,143,161,0.35)] transition hover:bg-[#F8A0A5] md:hidden"
+            className="inline-flex rounded-full bg-[#FF8FA1] px-4 py-2 text-sm font-black text-white shadow-[0_10px_22px_rgba(255,143,161,0.26)] transition hover:bg-[#F8A0A5] md:hidden"
           >
             Monte seu bolo
           </a>
@@ -348,8 +348,19 @@ export function App() {
         </div>
       </section>
 
-      <footer className="border-t border-[#ead8c8] px-5 py-8 text-center text-sm font-semibold text-[#6f5a50] lg:px-8">
-        FB Confeitaria - bolos personalizados, doces finos e encomendas especiais.
+      <footer className="border-t border-[#ead8c8] bg-white/70 px-5 py-8 text-center text-sm font-semibold text-[#6f5a50] lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 sm:flex-row">
+          <p className="font-black text-[#7B1E2B]">Sempre presente na sua comemoracao.</p>
+          <a
+            href="https://www.instagram.com/fbconfeitaria"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-[#FFD6DC] bg-white px-4 py-2 font-bold text-[#6F2429] transition hover:border-[#FF8FA1] hover:text-[#7B1E2B]"
+          >
+            <Instagram size={17} />
+            @fbconfeitaria
+          </a>
+        </div>
       </footer>
     </main>
   );

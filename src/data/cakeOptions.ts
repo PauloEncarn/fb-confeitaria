@@ -1,17 +1,17 @@
-import type { CakeFlavor, CakeSize, Decoration, Filling, FrostingColor, SelectOption, TierCircumference } from '../types/cake';
+import type { CakeFlavor, CakeSize, Decoration, Filling, FrostingColor, PowderColor, SelectOption, TierCircumference } from '../types/cake';
 
 export const sizeOptions: Array<SelectOption<CakeSize> & { tiers: number; basePrice: number }> = [
-  { value: 'P', label: '1 andar', description: 'Base única', tiers: 1, basePrice: 85, assetUrl: '/assets/cake-base-p.png' },
-  { value: 'M', label: '2 andares', description: 'Composição média', tiers: 2, basePrice: 145, assetUrl: '/assets/cake-base-m.png' },
-  { value: 'G', label: '3 andares', description: 'Composição alta', tiers: 3, basePrice: 205, assetUrl: '/assets/cake-base-g.png' },
+  { value: 'P', label: '1 andar', description: 'Base unica', tiers: 1, basePrice: 0, assetUrl: '/assets/cake-base-p.png' },
+  { value: 'M', label: '2 andares', description: 'Composicao media', tiers: 2, basePrice: 0, assetUrl: '/assets/cake-base-m.png' },
+  { value: 'G', label: '3 andares', description: 'Composicao alta', tiers: 3, basePrice: 0, assetUrl: '/assets/cake-base-g.png' },
 ];
 
 export const circumferenceOptions: Array<SelectOption<`${TierCircumference}`> & { valueNumber: TierCircumference; price: number }> = [
-  { value: '12', valueNumber: 12, label: '12 cm', price: 55 },
-  { value: '15', valueNumber: 15, label: '15 cm', price: 72 },
-  { value: '20', valueNumber: 20, label: '20 cm', price: 108 },
-  { value: '25', valueNumber: 25, label: '25 cm', price: 148 },
-  { value: '30', valueNumber: 30, label: '30 cm', price: 198 },
+  { value: '12', valueNumber: 12, label: '12x10 cm', price: 75 },
+  { value: '15', valueNumber: 15, label: '15x10 cm', price: 130 },
+  { value: '20', valueNumber: 20, label: '20x10 cm', price: 165 },
+  { value: '25', valueNumber: 25, label: '25x10 cm', price: 210 },
+  { value: '30', valueNumber: 30, label: '30x10 cm', price: 290 },
 ];
 
 export const flavorOptions: Array<SelectOption<CakeFlavor> & { tint: number }> = [
@@ -21,9 +21,29 @@ export const flavorOptions: Array<SelectOption<CakeFlavor> & { tint: number }> =
 ];
 
 export const fillingOptions: Array<SelectOption<Filling> & { stripe: number }> = [
-  { value: 'ninho', label: 'Ninho', price: 12, stripe: 0xfff5db, assetUrl: '/assets/filling-ninho.png' },
-  { value: 'brigadeiro', label: 'Brigadeiro', price: 14, stripe: 0x4a2618, assetUrl: '/assets/filling-brigadeiro.png' },
-  { value: 'strawberry', label: 'Morango', price: 16, stripe: 0xf43f5e, assetUrl: '/assets/filling-strawberry.png' },
+  { value: 'ninho', label: 'Ninho', stripe: 0xfff5db, assetUrl: '/assets/filling-ninho.png' },
+  { value: 'brigadeiro', label: 'Brigadeiro', stripe: 0x4a2618, assetUrl: '/assets/filling-brigadeiro.png' },
+  { value: 'strawberry', label: 'Morango', stripe: 0xf43f5e, assetUrl: '/assets/filling-strawberry.png' },
+  { value: 'doceLeite', label: 'Doce de leite', stripe: 0xc47a3b, assetUrl: '/assets/filling-ninho.png' },
+  { value: 'beijinho', label: 'Beijinho', stripe: 0xfff7ed, assetUrl: '/assets/filling-ninho.png' },
+  { value: 'oreo', label: 'Oreo', stripe: 0x2f2a2a, assetUrl: '/assets/filling-brigadeiro.png' },
+  { value: 'lemon', label: 'Limao', stripe: 0xd9f99d, assetUrl: '/assets/filling-ninho.png' },
+  { value: 'pineapple', label: 'Abacaxi', stripe: 0xfde68a, assetUrl: '/assets/filling-strawberry.png' },
+  { value: 'peanut', label: 'Amendoim', description: 'Adicional a combinar', stripe: 0xd6a56d, assetUrl: '/assets/filling-brigadeiro.png' },
+  { value: 'coconutPlum', label: 'Coco com ameixa', description: 'Adicional a combinar', stripe: 0x3f2a21, assetUrl: '/assets/filling-ninho.png' },
+  { value: 'ninhoStrawberry', label: 'Ninho com morango', description: 'Adicional a combinar', stripe: 0xffd6dc, assetUrl: '/assets/filling-strawberry.png' },
+  { value: 'other', label: 'Outro: qual?', stripe: 0xf8a0a5, assetUrl: '/assets/filling-ninho.png' },
+];
+
+export const specialFillingValues: Filling[] = ['peanut', 'coconutPlum', 'ninhoStrawberry'];
+
+export const powderColorOptions: Array<SelectOption<PowderColor>> = [
+  { value: 'white', label: 'Branco neve', color: '#ffffff' },
+  { value: 'pink', label: 'Rosa blush', color: '#ffd6dc' },
+  { value: 'gold', label: 'Dourado', color: '#d4af37' },
+  { value: 'silver', label: 'Prata', color: '#cbd5e1' },
+  { value: 'blue', label: 'Azul suave', color: '#93c5fd' },
+  { value: 'green', label: 'Verde suave', color: '#86efac' },
 ];
 
 export const frostingOptions: Array<SelectOption<FrostingColor> & { tint: number }> = [

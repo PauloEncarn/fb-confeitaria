@@ -5,9 +5,19 @@ import { flavorOptions, frostingOptions } from '../data/cakeOptions';
 import { getThemeById, type CakeTheme } from '../data/cakeThemes';
 import { useCakeStore } from '../store/useCakeStore';
 
-const tierHeights = [1.08, 1.0, 0.94];
-
 const circumferenceToRadius = (circumference: number) => 0.72 + (circumference / 30) * 1.75;
+
+const getTierHeight = (tierIndex: number, totalTiers: number) => {
+  if (totalTiers === 1) {
+    return 1.34;
+  }
+
+  if (totalTiers === 2) {
+    return tierIndex === 0 ? 0.98 : 0.9;
+  }
+
+  return [0.9, 0.84, 0.78][tierIndex] ?? 0.78;
+};
 
 const colorFromNumber = (value: number) => new THREE.Color(value);
 
@@ -212,7 +222,12 @@ const createFlower = () => {
 
 const createTopper = (message: string, isCustom: boolean) => {
   const group = new THREE.Group();
-  const cleanMessage = message.trim() || 'Parabens';
+  const messageLines = message
+    .split('\n')
+    .map((line) => line.trim())
+    .filter(Boolean)
+    .slice(0, 3);
+  const cleanMessages = messageLines.length ? messageLines : ['Parabens'];
   const width = isCustom ? 1.78 : 1.32;
   const height = isCustom ? 0.62 : 0.44;
 
@@ -240,10 +255,15 @@ const createTopper = (message: string, isCustom: boolean) => {
     }
 
     ctx.fillStyle = '#3f2a21';
-    ctx.font = cleanMessage.length > 18 ? '700 54px Georgia' : '700 68px Georgia';
+    const longestMessage = cleanMessages.reduce((longest, current) => (current.length > longest.length ? current : longest), '');
+    ctx.font = cleanMessages.length > 1 || longestMessage.length > 18 ? '700 48px Georgia' : '700 68px Georgia';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.fillText(cleanMessage, canvas.width / 2, canvas.height / 2 + 6, canvas.width - 120);
+    const lineHeight = cleanMessages.length > 1 ? 58 : 72;
+    const startY = canvas.height / 2 - ((cleanMessages.length - 1) * lineHeight) / 2 + 6;
+    cleanMessages.forEach((line, index) => {
+      ctx.fillText(line, canvas.width / 2, startY + index * lineHeight, canvas.width - 120);
+    });
   }
 
   const texture = new THREE.CanvasTexture(canvas);
@@ -777,7 +797,7 @@ export function CakeCanvas() {
 
     const activeProfiles = Array.from({ length: tiers }, (_, index) => ({
       radius: circumferenceToRadius(tierCircumferences[index] ?? 20),
-      height: tierHeights[index] ?? 0.76,
+      height: getTierHeight(index, tiers),
     }));
 
     let y = -0.98;
